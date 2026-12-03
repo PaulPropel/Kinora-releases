@@ -1,0 +1,34 @@
+Kinora
+Copyright (c) 2026 Leonard Harvey Limited. All rights reserved.
+
+Kinora is free to download and use, at home or at work. Leonard Harvey
+Limited gives you a personal, non-exclusive, non-transferable licence to
+install and use Kinora on computers you own or control.
+
+Apart from what the open source licences below allow, please don't sell
+Kinora, include it in something you charge for, or share changed copies
+of it. If you'd like to share Kinora, share a link to this repository.
+
+Open source software
+
+Kinora is built with open source software, and downloads more when you
+use some features. This includes mpv, FFmpeg, whisper.cpp, Mozilla's
+Bergamot translation engine, yt-dlp and Deno. Each comes with its own
+licence, and some use the GNU General Public License or the GNU Lesser
+General Public License. Those licences give you rights of their own, and
+nothing in this licence limits them. Where this licence and an open
+source licence disagree about that software, the open source licence
+applies.
+
+No warranty
+
+Except where the law says otherwise, Kinora is provided as it is, without
+any warranty. As far as the law allows, Leonard Harvey Limited isn't
+liable for any indirect or consequential loss, or for any loss of data,
+profit, revenue or business.
+
+Nothing in this licence limits any rights you have under the Consumer
+Guarantees Act 1993, the Fair Trading Act 1986 or any other law that
+can't be excluded, in New Zealand or wherever you live.
+
+New Zealand law governs this licence.
